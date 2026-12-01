@@ -1,0 +1,47 @@
+{
+  "profile": {
+    "name": "noobcrab",
+    "tagline": "games and tools by a one-person indie studio",
+    "links": [
+      { "label": "itch.io", "url": "https://noobcrab.itch.io/" },
+      { "label": "Ko-fi", "url": "https://ko-fi.com/noobcrab" },
+      { "label": "GitHub", "url": "https://github.com/noobcrab" },
+      { "label": "Nexus Mods", "url": "https://www.nexusmods.com/profile/noobcrab" }
+    ],
+    "support": { "label": "Ko-fi", "url": "https://ko-fi.com/noobcrab" }
+  },
+  "works": [
+    {
+      "id": "fallout2-first-person",
+      "title": "Jodo - Fallout 2 in First Person",
+      "kind": "game",
+      "status": "In development",
+      "version": "0.1.5",
+      "blurb": "Fallout 2's maps, rules and people, played in first person with your own copy of the game.",
+      "image": "https://img.itch.zone/aW1nLzMyOTYwNjkyLnBuZw==/original/AhmhOK.png",
+      "platforms": ["Windows", "Linux"],
+      "price": "Free",
+      "source": "closed",
+      "note": "Needs your own Fallout 2 (GOG or Steam).",
+      "links": [
+        { "label": "itch.io", "url": "https://noobcrab.itch.io/jodo-fallout2-first-person" },
+        { "label": "Nexus Mods", "url": "https://www.nexusmods.com/fallout2/mods/198" },
+        { "label": "Trailer", "url": "https://youtu.be/Chtfvv9slrU" }
+      ]
+    },
+    {
+      "id": "noobpixelsprite",
+      "title": "NoobPixelSprite",
+      "kind": "tool",
+      "status": "Released",
+      "blurb": "The pixel editor you don't need to learn: brush, layers, frames and a timeline. Reads and writes .aseprite, PNG sheets and JSON atlases.",
+      "image": "https://img.itch.zone/aW1nLzI4NTQyODQ3LnBuZw==/original/4tnAAx.png",
+      "platforms": ["Windows"],
+      "price": "Free 7-day trial",
+      "source": "closed",
+      "links": [
+        { "label": "itch.io", "url": "https://noobcrab.itch.io/noobpixelsprite" }
+      ]
+    }
+  ]
+}
