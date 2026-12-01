@@ -83,10 +83,13 @@
     list.replaceChildren(...items.map((i) => i.node), empty);
 
     const links = [...document.querySelectorAll('.tabs a')];
+    // A section with no work gets no tab (Home always shows).
+    const used = new Set(items.map((i) => i.tab));
+    for (const a of links) a.hidden = a.dataset.tab !== 'home' && !used.has(a.dataset.tab);
 
     function show() {
       const hash = location.hash.slice(1);
-      const tab = TABS.includes(hash) ? hash : 'home';
+      const tab = TABS.includes(hash) && used.has(hash) ? hash : 'home';
       for (const a of links) {
         if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page');
         else a.removeAttribute('aria-current');
