@@ -29,6 +29,12 @@ Add an entry to `works` in `works.json`. Home lists every work in this order; Ga
 
 The top of the page is `profile`: `tagline` (the green line) and `about` (the text under it).
 
+## Changing the page itself
+
+After changing `style.css` or `main.js`, raise the `?v=` number on both in
+`index.html`: browsers keep the old files for up to 10 minutes otherwise, and a
+new `index.html` with an old `main.js` cannot draw the list.
+
 ## Looking at it locally
 
 ```
