@@ -1,14 +1,8 @@
 {
   "profile": {
     "name": "noobcrab",
-    "tagline": "games and tools by a one-person indie studio",
-    "links": [
-      { "label": "itch.io", "url": "https://noobcrab.itch.io/" },
-      { "label": "Ko-fi", "url": "https://ko-fi.com/noobcrab" },
-      { "label": "GitHub", "url": "https://github.com/noobcrab" },
-      { "label": "Nexus Mods", "url": "https://www.nexusmods.com/profile/noobcrab" }
-    ],
-    "support": { "label": "Ko-fi", "url": "https://ko-fi.com/noobcrab" }
+    "tagline": "just sharing the AI slop I made",
+    "about": "Games, tools and mods I make with AI in my spare time. Some are open source, some aren't, most are free. Each one links to wherever it lives: itch.io, Nexus Mods, GitHub."
   },
   "works": [
     {
@@ -41,6 +35,16 @@
       "source": "closed",
       "links": [
         { "label": "itch.io", "url": "https://noobcrab.itch.io/noobpixelsprite" }
+      ]
+    },
+    {
+      "id": "ko-fi",
+      "title": "Buy me a coffee",
+      "kind": "support",
+      "icon": "☕",
+      "blurb": "Everything free here stays free. If something saved you time or made you laugh, a coffee keeps the next one coming.",
+      "links": [
+        { "label": "Ko-fi", "url": "https://ko-fi.com/noobcrab" }
       ]
     }
   ]

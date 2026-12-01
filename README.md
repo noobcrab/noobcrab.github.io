@@ -14,11 +14,12 @@ Add an entry to `works` in `works.json`. Home lists every work in this order; Ga
 |---|---|
 | `id` | short name, unique |
 | `title` | |
-| `kind` | `game` (the Games tab), `tool` (Tools); anything else, e.g. `mod` or `app`, goes under Others |
+| `kind` | `game` (the Games tab), `tool` (Tools); anything else, e.g. `mod` or `app`, goes under Others; `support` (the Ko-fi entry) shows on Home only, after every work |
 | `status` | e.g. `Released`, `In development`, `Coming soon` |
 | `version` | optional |
 | `blurb` | one or two sentences |
 | `image` | cover picture URL, 630 × 500 looks best (an itch.io cover's `original` URL works) |
+| `icon` | optional, shown in place of a cover when there is no `image` |
 | `platforms` | e.g. `["Windows", "Linux", "Web"]` |
 | `price` | e.g. `Free`, `Free 7-day trial` |
 | `source` | `open` (shows an "Open source" badge) or `closed` |
@@ -26,7 +27,7 @@ Add an entry to `works` in `works.json`. Home lists every work in this order; Ga
 | `links` | `[{ "label": "itch.io", "url": "..." }, ...]`, the first one is the main button |
 | `hidden` | optional, `true` keeps it off the page |
 
-The profile links at the top are `profile.links`.
+The top of the page is `profile`: `tagline` (the green line) and `about` (the text under it).
 
 ## Looking at it locally
 
