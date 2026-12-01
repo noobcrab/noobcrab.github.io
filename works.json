@@ -24,6 +24,22 @@
       ]
     },
     {
+      "id": "diablo-first-person",
+      "title": "Jodo - Diablo in First Person",
+      "kind": "game",
+      "status": "In development",
+      "version": "0.1.0",
+      "blurb": "Diablo's dungeons, rules and people, played in first person with your own copy of the game.",
+      "image": "img/diablo-first-person.png",
+      "platforms": ["Windows"],
+      "price": "Free",
+      "source": "closed",
+      "note": "Needs your own Diablo (GOG).",
+      "links": [
+        { "label": "itch.io", "url": "https://noobcrab.itch.io/jodo-diablo-first-person" }
+      ]
+    },
+    {
       "id": "noobpixelsprite",
       "title": "NoobPixelSprite",
       "kind": "tool",
